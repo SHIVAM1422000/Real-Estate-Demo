@@ -1,0 +1,6 @@
+{
+  "name": "Aurelis Luxury Real Estate & Developer CMS",
+  "description": "Ultra-premium architectural real-estate developer website and CMS portal with dynamic project management, enquiry tracking, and centralized design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

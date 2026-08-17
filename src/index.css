@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-cinzel: 'Cinzel', serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0D0D0F;
+    color: #FAF8F5;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-display {
+    font-family: var(--font-cinzel);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A32;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Subtle image overlay & architectural glow utilities */
+.luxury-border {
+  border-color: rgba(197, 168, 128, 0.2);
+}
+
+.luxury-border-light {
+  border-color: rgba(250, 248, 245, 0.1);
+}
+
+.glass-panel {
+  background: rgba(18, 18, 22, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 168, 128, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(250, 248, 245, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(250, 248, 245, 0.08);
+}
+
+/* Texture overlay for ultra-premium architectural feel */
+.bg-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Responsive Desktop Content Container Width Expansion */
+@media (min-width: 1280px) {
+  .max-w-7xl,
+  .max-w-6xl {
+    max-width: min(92vw, 1480px) !important;
+  }
+}
+
+@media (min-width: 1536px) {
+  .max-w-7xl,
+  .max-w-6xl {
+    max-width: min(90vw, 1580px) !important;
+  }
+}
+
+@media (min-width: 1920px) {
+  .max-w-7xl,
+  .max-w-6xl {
+    max-width: min(86vw, 1680px) !important;
+  }
+}
